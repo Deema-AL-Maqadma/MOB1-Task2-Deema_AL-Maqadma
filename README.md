@@ -17,12 +17,12 @@ This repository contains a modular multi-application suite developed in **Native
 
 ### ☀️ Light Theme Showcase
 <p align="center">
-  <img src="mockup_task2_light.png" width="800" alt="Task 2 Light Showcase Mockup" />
+  <img src="mockup_task2_light.jpeg" width="800" alt="Task 2 Light Showcase Mockup" />
 </p>
 
 ### 🌙 Dark Theme Showcase
 <p align="center">
-  <img src="mockup_task2_dark.png" width="800" alt="Task 2 Dark Showcase Mockup" />
+  <img src="mockup_task2_dark.jpeg" width="800" alt="Task 2 Dark Showcase Mockup" />
 </p>
 
 ---
@@ -65,7 +65,7 @@ Every interface is fully compliant with Material Design guidelines, leveraging s
 
 ## 🔗 Submission Deliverables
 * **📁 Google Drive Evidence Folder (All 10 Light/Dark Screenshots):**  
-  [Click here to view original screenshots](https://drive.google.com) *(الصقي رابط مجلد درايف هنا)*
+  [Click here to view original screenshots](https://drive.google.com/drive/folders/15jo7HhiOkhDwkzD5-E7UNJzmcCoy9yHX?usp=sharing)
 
 ---
 
