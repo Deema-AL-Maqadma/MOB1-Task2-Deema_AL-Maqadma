@@ -1,3 +1,9 @@
 <resources>
     <string name="app_name">MOB1-Task2-Deema_AL-Maqadma</string>
+    <string name="_4_affirmations_app">4. Affirmations App 📜</string>
+    <string name="_5_courses_list_daydream">5. Courses List (Daydream) 📚</string>
+    <string name="_3_tip_calculator_app">3. Tip Calculator App 💵</string>
+    <string name="mobile_development_task_2">Mobile Development - Task 2</string>
+    <string name="_1_dice_roller_app">1. Dice Roller App 🎲</string>
+    <string name="_2_lemonade_app">2. Lemonade App 🍋</string>
 </resources>

@@ -21,19 +21,19 @@ public class MainActivity extends AppCompatActivity {
                 startActivity(new Intent(MainActivity.this, LemonadeActivity.class))
         );
 
-//        // فتح التطبيق الثالث (Tip Calculator)
-//        findViewById(R.id.btnTip).setOnClickListener(v ->
-//                startActivity(new Intent(MainActivity.this, TipCalculatorActivity.class))
-//        );
-//
-//        // فتح التطبيق الرابع (Affirmations)
-//        findViewById(R.id.btnAffirmations).setOnClickListener(v ->
-//                startActivity(new Intent(MainActivity.this, AffirmationsActivity.class))
-//        );
-//
-//        // فتح التطبيق الخامس (Courses List)
-//        findViewById(R.id.btnCourses).setOnClickListener(v ->
-//                startActivity(new Intent(MainActivity.this, CoursesActivity.class))
-//        );
+        // فتح التطبيق الثالث (Tip Calculator)
+        findViewById(R.id.btnTip).setOnClickListener(v ->
+                startActivity(new Intent(MainActivity.this, TipCalculatorActivity.class))
+        );
+
+        // فتح التطبيق الرابع (Affirmations)
+        findViewById(R.id.btnAffirmations).setOnClickListener(v ->
+                startActivity(new Intent(MainActivity.this, AffirmationsActivity.class))
+        );
+
+        // فتح التطبيق الخامس (Courses List)
+        findViewById(R.id.btnCourses).setOnClickListener(v ->
+                startActivity(new Intent(MainActivity.this, CoursesActivity.class))
+        );
     }
 }
