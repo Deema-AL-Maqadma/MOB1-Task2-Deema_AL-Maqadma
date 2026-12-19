@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 1. ألوان Dice Roller Dark -->
+    <color name="dice_bg">#1E1F22</color>
+    <color name="dice_btn_color">#D0BCFF</color>
+
+    <!-- 2. ألوان Lemonade Dark -->
+    <color name="lemon_top_bar">#C5A600</color>
+    <color name="lemon_bg">#1A120B</color>
+    <color name="lemon_card_bg">#437B60</color>
+    <color name="lemon_text">#FFFFFF</color>
+
+    <!-- 3. ألوان Tip Calculator Dark -->
+    <color name="tip_bg">#071A24</color>
+    <color name="tip_card_bg">#3E2730</color>
+    <color name="tip_text_title">#E0F2FE</color>
+    <color name="tip_text_result">#E0F2FE</color>
+</resources>

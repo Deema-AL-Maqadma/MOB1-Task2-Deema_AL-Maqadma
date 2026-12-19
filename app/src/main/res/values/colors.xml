@@ -1,5 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
+    <!-- ألوان عامة -->
     <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+
+    <!-- 1. ألوان Dice Roller -->
+    <color name="dice_bg">#FAF8FF</color>
+    <color name="dice_btn_color">#6750A4</color>
+
+    <!-- 2. ألوان Lemonade -->
+    <color name="lemon_top_bar">#FEE542</color>
+    <color name="lemon_bg">#FFFFFF</color>
+    <color name="lemon_card_bg">#C3EBD7</color>
+    <color name="lemon_text">#212121</color>
+
+    <!-- 3. ألوان Tip Calculator -->
+    <color name="tip_bg">#FFFFFF</color>
+    <color name="tip_card_bg">#FCE4EC</color>
+    <color name="tip_text_title">#1C2A39</color>
+    <color name="tip_text_result">#0D253A</color>
 </resources>
