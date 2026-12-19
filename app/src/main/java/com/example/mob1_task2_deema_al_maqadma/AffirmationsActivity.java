@@ -4,6 +4,10 @@ import android.os.Bundle;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
+
+import com.example.mob1_task2_deema_al_maqadma.adapter.AffirmationsAdapter;
+import com.example.mob1_task2_deema_al_maqadma.model.Affirmation;
+
 import java.util.ArrayList;
 import java.util.List;
 

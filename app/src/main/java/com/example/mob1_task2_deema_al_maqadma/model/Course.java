@@ -1,4 +1,4 @@
-package com.example.mob1_task2_deema_al_maqadma;
+package com.example.mob1_task2_deema_al_maqadma.model;
 
 public class Course {
     private final String name;

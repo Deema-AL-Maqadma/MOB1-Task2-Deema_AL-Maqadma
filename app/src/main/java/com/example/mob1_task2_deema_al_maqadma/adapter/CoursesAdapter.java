@@ -1,4 +1,4 @@
-package com.example.mob1_task2_deema_al_maqadma;
+package com.example.mob1_task2_deema_al_maqadma.adapter;
 
 import android.view.LayoutInflater;
 import android.view.View;
@@ -7,6 +7,10 @@ import android.widget.ImageView;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
+
+import com.example.mob1_task2_deema_al_maqadma.R;
+import com.example.mob1_task2_deema_al_maqadma.model.Course;
+
 import java.util.List;
 
 public class CoursesAdapter extends RecyclerView.Adapter<CoursesAdapter.ViewHolder> {
