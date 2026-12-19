@@ -1,19 +1,57 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".MainActivity">
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
 
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Hello World!"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        android:layout_marginBottom="32dp"
+        android:text="@string/mobile_development_task_2"
+        android:textSize="22sp"
+        android:textStyle="bold" />
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+    <Button
+        android:id="@+id/btnDice"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginBottom="12dp"
+        android:text="@string/_1_dice_roller_app"
+        app:cornerRadius="12dp" />
+
+    <Button
+        android:id="@+id/btnLemonade"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginBottom="12dp"
+        android:text="@string/_2_lemonade_app"
+        app:cornerRadius="12dp" />
+
+    <Button
+        android:id="@+id/btnTip"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginBottom="12dp"
+        android:text="@string/_3_tip_calculator_app"
+        app:cornerRadius="12dp" />
+
+    <Button
+        android:id="@+id/btnAffirmations"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginBottom="12dp"
+        android:text="@string/_4_affirmations_app"
+        app:cornerRadius="12dp" />
+
+    <Button
+        android:id="@+id/btnCourses"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="@string/_5_courses_list_daydream"
+        app:cornerRadius="12dp" />
+</LinearLayout>

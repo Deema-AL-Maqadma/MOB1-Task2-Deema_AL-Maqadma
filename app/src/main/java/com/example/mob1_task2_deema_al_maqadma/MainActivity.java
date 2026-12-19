@@ -1,24 +1,39 @@
 package com.example.mob1_task2_deema_al_maqadma;
 
+import android.content.Intent;
 import android.os.Bundle;
-
-import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
-import androidx.core.graphics.Insets;
-import androidx.core.view.ViewCompat;
-import androidx.core.view.WindowInsetsCompat;
 
 public class MainActivity extends AppCompatActivity {
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        EdgeToEdge.enable(this);
         setContentView(R.layout.activity_main);
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
-            Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
-            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
-            return insets;
-        });
+
+        // فتح التطبيق الأول (Dice Roller)
+        findViewById(R.id.btnDice).setOnClickListener(v ->
+                startActivity(new Intent(MainActivity.this, DiceRollerActivity.class))
+        );
+
+        // فتح التطبيق الثاني (Lemonade)
+        findViewById(R.id.btnLemonade).setOnClickListener(v ->
+                startActivity(new Intent(MainActivity.this, LemonadeActivity.class))
+        );
+
+//        // فتح التطبيق الثالث (Tip Calculator)
+//        findViewById(R.id.btnTip).setOnClickListener(v ->
+//                startActivity(new Intent(MainActivity.this, TipCalculatorActivity.class))
+//        );
+//
+//        // فتح التطبيق الرابع (Affirmations)
+//        findViewById(R.id.btnAffirmations).setOnClickListener(v ->
+//                startActivity(new Intent(MainActivity.this, AffirmationsActivity.class))
+//        );
+//
+//        // فتح التطبيق الخامس (Courses List)
+//        findViewById(R.id.btnCourses).setOnClickListener(v ->
+//                startActivity(new Intent(MainActivity.this, CoursesActivity.class))
+//        );
     }
 }
