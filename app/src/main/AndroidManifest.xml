@@ -23,6 +23,9 @@
         </activity>
         <activity android:name=".DiceRollerActivity" android:exported="false" />
         <activity android:name=".LemonadeActivity" android:exported="false" />
-    </application>
+        <activity android:name=".TipCalculatorActivity" android:exported="false" />
+        <activity android:name=".AffirmationsActivity" android:exported="false" />
+        <activity android:name=".CoursesActivity" android:exported="false" />
+        </application>
 
 </manifest>
